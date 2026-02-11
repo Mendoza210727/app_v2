@@ -31,7 +31,7 @@ First, we note that we want to use the official Microsoft .NET SDK image
 to build our project.
 
 ```
-image: microsoft/dotnet:latest
+image: microsoft/dotnet:latest prueba
 ```
 
 We're defining two stages here: `build`, and `test`. As your project grows
